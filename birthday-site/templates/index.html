@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You 💖</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<audio id="music" loop>
+    <source src="{{ url_for('static', filename='music.mp3') }}">
+</audio>
+
+<!-- 🎬 Intro -->
+<div id="startScreen">
+    <h1>I made something for you… 💖</h1>
+    <p>Tap anywhere</p>
+</div>
+
+<div class="container">
+
+    <!-- ⏳ Countdown -->
+    <div id="countdown">30</div>
+
+    <!-- ✨ Main -->
+    <h1 id="mainText">Happy Birthday {{name}}</h1>
+    <p id="subText">Wishing you all the very bestt!! ✨</p>
+
+    <div id="cake">🎂</div>
+
+    <!-- 🎥 Videos -->
+    <video id="leftVideo" class="side-video left" muted loop playsinline>
+        <source src="{{ url_for('static', filename='left.mp4') }}">
+    </video>
+
+    <video id="rightVideo" class="side-video right" muted loop playsinline>
+        <source src="{{ url_for('static', filename='right.mp4') }}">
+    </video>
+
+    <!-- 📸 Slideshow -->
+    <div class="slideshow">
+        <img src="{{ url_for('static', filename='photo1.jpg') }}">
+        <img src="{{ url_for('static', filename='photo2.jpg') }}">
+        <img src="{{ url_for('static', filename='photo3.jpg') }}">
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
